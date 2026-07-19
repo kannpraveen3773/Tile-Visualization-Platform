@@ -27,6 +27,6 @@ export const errorHandler = (
 
   res.status(statusCode).json({
     message: error.message,
-    stack: process.env.NODE_ENV === 'production' ? undefined : error.stack,
+    stack: process.env.NODE_ENV === 'prodgituction' ? undefined : error.stack,
   });
 };
